@@ -36,7 +36,7 @@ I'm still working on it. All the data is made up (synthetic), and I measured the
 
 <h2><img src="assets/title-quality.png" width="348" alt="Quality background"></h2>
 
-- Started the switch from clipboards to tablets for QC inspection, which let us inspect about 3 to 4 times as much
+- Started the switch from paper and clipboards to tablets for QC inspection. I can now see every material in a job on the spot, instead of going back to a computer to look it up. The most I could inspect in a day went from about 300 points to 1,000-1,200
 - Certified internal auditor for ISO 9001 (quality), ISO 14001 (environment) and ISO 45001 (workplace safety)
 - Certified galvanizing inspector (BNSP, Indonesia's national certification agency)
 - Bachelor's degree in Metallurgical Engineering
