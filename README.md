@@ -4,7 +4,9 @@
 
 I'm a QA/QC engineer. For 5+ years I've worked in hot-dip galvanizing, where steel is coated in zinc to protect it from rust.
 
-Now I also build AI tools for quality management systems (QMS). They help with everyday quality work: finding the right procedure, grading audit findings, and spotting problems early.
+I'm always looking for new ways to make a system more efficient. At the plant, I started the switch from paper to tablets for inspection, and the most I could check in a day went from about 300 points to 1,000-1,200.
+
+Now I'm taking that further with AI. I build tools for quality management systems (QMS) that help people find the right procedure, grade audit findings, and spot problems early.
 
 <h2><img src="assets/title-project.png" width="252" alt="Main project"></h2>
 
@@ -36,7 +38,7 @@ I'm still working on it. All the data is made up (synthetic), and I measured the
 
 <h2><img src="assets/title-quality.png" width="348" alt="Quality background"></h2>
 
-- Started the switch from paper and clipboards to tablets for QC inspection. I can now see every material in a job on the spot, instead of going back to a computer to look it up. The most I could inspect in a day went from about 300 points to 1,000-1,200
+- Started the switch from paper and clipboards to tablets for QC inspection. I can now see every material in a job on the spot, instead of going back to a computer to look it up, so inspections are faster and more complete
 - Certified internal auditor for ISO 9001 (quality), ISO 14001 (environment) and ISO 45001 (workplace safety)
 - Certified galvanizing inspector (BNSP, Indonesia's national certification agency)
 - Bachelor's degree in Metallurgical Engineering
