@@ -2,41 +2,43 @@
 
 # Hi, I'm Febryan Mughni
 
-I'm a QA/QC engineer with 5+ years in hot-dip galvanizing, and I build AI tools for quality management systems (QMS). I work on problems I know from the job: outdated procedures still in use, inconsistent audit grading, and defects found too late.
+I'm a QA/QC engineer. For 5+ years I've worked in hot-dip galvanizing, where steel is coated in zinc to protect it from rust.
+
+Now I also build AI tools for quality management systems (QMS). They help with everyday quality work: finding the right procedure, grading audit findings, and spotting problems early.
 
 <h2><img src="assets/title-project.png" width="252" alt="Main project"></h2>
 
 **[QMS Audit & Document Control Copilot](https://github.com/fbrynmghni/qms-copilot)**
 
-An assistant for quality teams that answers questions from controlled documents, grades audit findings, and flags batches likely to need rework.
+A helper for quality teams. It tackles three common problems:
 
-| Problem | What I built | Result on synthetic data |
+| The problem | What the tool does | How well it works |
 |---|---|---|
-| People follow a procedure that has been replaced | Document Q&A (RAG) that reads only current revisions and cites its source | 35 of 35 test questions correct, none answered from an obsolete revision |
-| Serious audit findings get graded as minor | Text classifier with a tuned threshold for major findings | Finds 35 of 52 major findings, up from 24, by flagging 24% of findings for review |
-| Rework is discovered only after coating | Risk score for each batch before coating thickness is measured | Checking 29% of batches catches 73% of those that need rework |
+| Someone follows an old procedure that has already been replaced | Answers questions from the latest version only, and shows which document the answer came from | 35 of 35 test questions answered correctly, none from an old version |
+| A serious audit finding gets marked as minor | Reads the finding and suggests how serious it is, then a person decides | Catches 35 of 52 serious findings, up from 24. The trade-off: people double-check about 1 in 4 findings |
+| Batches that need rework are only found after coating | Points out risky batches before the coating is measured | Checking the riskiest 29% of batches finds 73% of those that need rework |
 
-**[Try the live demo](https://qms-copilot.streamlit.app)** (or see the [API docs](https://qms-copilot-y76a.onrender.com/docs)). It runs on free servers that sleep when idle, so the first request can take about a minute.
+**[Try the live demo](https://qms-copilot.streamlit.app)**. It runs on free servers that go to sleep when nobody uses them, so the first answer can take about a minute. For developers, there are also [API docs](https://qms-copilot-y76a.onrender.com/docs).
 
-Work in progress. The results above were measured on my own machine, not on the live server. How each number was measured, and what did not work, is in the [evaluation log](https://github.com/fbrynmghni/qms-copilot/blob/main/docs/EVALUATION_LOG.md).
+I'm still working on it. All the data is made up (synthetic), and I measured these results on my own laptop, so a real plant would give different numbers. I keep notes on how I tested it, and what didn't work, in the [evaluation log](https://github.com/fbrynmghni/qms-copilot/blob/main/docs/EVALUATION_LOG.md).
 
 <h2><img src="assets/title-other.png" width="284" alt="Other projects"></h2>
 
-- **[IT helpdesk assistant](https://github.com/fbrynmghni/assignment-helpdesk-agent-febryan)** (bootcamp): a FastAPI service that answers policy questions with RAG and looks up ticket status with a tool call.
-- **[Helpdesk evaluation and safety](https://github.com/fbrynmghni/assignment-ai-evaluation-febryan)** (bootcamp): I tested that assistant, traced the failures and fixed them. Test scenarios passed went from 9 to 11 of 12, and the first response from 11.8 to 3.4 seconds (single runs).
-- **[GalvaAI](https://github.com/fbrynmghni/Hot-Dip-Galvanize-AI-Assistant)** (in progress): a galvanizing assistant where tested functions, not the language model, calculate engineering values. The standard values it uses are not verified yet.
+- **[IT helpdesk assistant](https://github.com/fbrynmghni/assignment-helpdesk-agent-febryan)** (bootcamp): answers common staff questions, like how to reset a password, and looks up the status of a support ticket.
+- **[Helpdesk testing and fixes](https://github.com/fbrynmghni/assignment-ai-evaluation-febryan)** (bootcamp): I tested that assistant, found out why some answers failed, and fixed them. It now passes 11 of 12 test cases instead of 9, and the first answer takes 3.4 seconds instead of 11.8 (each measured once).
+- **[GalvaAI](https://github.com/fbrynmghni/Hot-Dip-Galvanize-AI-Assistant)** (in progress): answers questions about galvanizing. Tested code does the calculations, so the AI doesn't guess the numbers. I still need to check its standard values against the official documents.
 
 <h2><img src="assets/title-tools.png" width="236" alt="Tools I use"></h2>
 
-- **Machine learning:** Python, pandas, scikit-learn, PyTorch, Hugging Face Transformers
-- **LLM applications:** LangChain, Chroma, FAISS, Ollama, LangSmith
-- **Services and tooling:** FastAPI, Streamlit, Docker, pytest, uv, Git
+- **To work with data and train models:** Python, pandas, scikit-learn, PyTorch, Hugging Face Transformers
+- **To build AI that answers from documents (RAG):** LangChain, Chroma, FAISS, Ollama, LangSmith
+- **To turn it into a working app:** FastAPI, Streamlit, Docker, pytest, uv, Git
 
 <h2><img src="assets/title-quality.png" width="348" alt="Quality background"></h2>
 
-- Started the move from clipboard to tablet-based QC inspection, which raised inspection capacity by about 3 to 4 times
-- Certified internal auditor for ISO 9001, ISO 14001 and ISO 45001
-- Certified galvanizing inspector (BNSP, Indonesia)
+- Started the switch from clipboards to tablets for QC inspection, which let us inspect about 3 to 4 times as much
+- Certified internal auditor for ISO 9001 (quality), ISO 14001 (environment) and ISO 45001 (workplace safety)
+- Certified galvanizing inspector (BNSP, Indonesia's national certification agency)
 - Bachelor's degree in Metallurgical Engineering
 
 <h2><img src="assets/title-contact.png" width="172" alt="Contact"></h2>
